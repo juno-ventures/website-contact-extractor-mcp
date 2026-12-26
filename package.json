@@ -1,0 +1,21 @@
+{
+  "name": "website-contact-extractor-mcp",
+  "version": "0.1.0",
+  "description": "CLI and MCP setup to extract business emails, phones, socials and tech signals from websites via the juno-ventures/website-contact-extractor Apify Actor",
+  "type": "module",
+  "license": "MIT",
+  "author": "Juno Ventures",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juno-ventures/website-contact-extractor-mcp.git"
+  },
+  "bin": {
+    "contact-extract": "bin/contact-extract.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

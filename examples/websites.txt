@@ -1,0 +1,4 @@
+# one website per line
+apify.com
+yoast.com
+automattic.com
